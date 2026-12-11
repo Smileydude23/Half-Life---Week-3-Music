@@ -30,7 +30,21 @@ https://cad.onshape.com/documents/71ea753dc1abd63a800abe15/w/5a70a4849fe1ac86939
 # JLCPCB Shipping
 <img width="1827" height="740" alt="image" src="https://github.com/user-attachments/assets/c81ed23b-e8cd-442c-b303-7fb9e78f772b" />
 
-# Images of Project
+# Updated Images of Project
+(after the review)
+<img width="677" height="657" alt="Screenshot 2026-12-10 230636" src="https://github.com/user-attachments/assets/1b9f8921-0eaf-42c8-b261-0cd258fbfa6b" />
+<img width="863" height="735" alt="Screenshot 2026-12-10 224932" src="https://github.com/user-attachments/assets/9b7a671e-b391-46eb-ba91-e9307f64d0ac" />
+<img width="1206" height="797" alt="Screenshot 2026-12-10 224703" src="https://github.com/user-attachments/assets/eaffef56-1d10-4dc7-a729-0230629a7deb" />
+<img width="1213" height="772" alt="Screenshot 2026-12-10 224258" src="https://github.com/user-attachments/assets/48962e39-2744-4538-8a3f-9f6840ba65e1" />
+<img width="282" height="335" alt="Screenshot 2026-12-10 223246" src="https://github.com/user-attachments/assets/b61968fd-adba-4a99-8195-9aaf104fbbd1" />
+<img width="950" height="467" alt="Screenshot 2026-12-10 221646" src="https://github.com/user-attachments/assets/e36675c9-8587-430b-8e24-d4aa6df80d30" />
+<img width="1032" height="477" alt="Screenshot 2026-12-10 220230" src="https://github.com/user-attachments/assets/861fd174-6471-426d-ab5d-8297b03a5122" />
+<img width="632" height="637" alt="Screenshot 2026-12-10 231609" src="https://github.com/user-attachments/assets/1815f34c-5b62-4b3b-aa94-f48f1f1dc929" />
+<img width="861" height="693" alt="Screenshot 2026-12-10 231557" src="https://github.com/user-attachments/assets/5c04fd0e-a246-45dc-87df-8e78c90eaaf3" />
+<img width="1027" height="760" alt="Screenshot 2026-12-10 231541" src="https://github.com/user-attachments/assets/198d87f9-929f-4804-ba5a-71cc62c0baa6" />
+
+
+# Old Images of Project
 <img width="1127" height="497" alt="Screenshot 2026-10-23 151813" src="https://github.com/user-attachments/assets/5e01bf2d-9f4c-4b65-a029-cad5c1e8452b" />
 <img width="586" height="688" alt="Screenshot 2026-10-23 150450" src="https://github.com/user-attachments/assets/5729cd27-7ec1-4588-bda1-d1d83ae39c3a" />
 <img width="662" height="692" alt="Screenshot 2026-10-23 150438" src="https://github.com/user-attachments/assets/55d982da-f0d8-449e-a349-344e4deefa32" />
