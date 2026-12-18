@@ -23,9 +23,8 @@ My project for week 2 of Half Life, designing a MIDI keyboard fit with a custom 
 | Estimated shipping | $4.60 |
 | **Estimated total** | **$29.71 USD** |
 
-# Links to View PCB and schematic
-[![View PCB!](https://hack.club/pcb-badge)](https://kicanvas.org/?repo=https://github.com/Smileydude23/Half-Life---Week-3-Music/tree/main)
-https://cad.onshape.com/documents/71ea753dc1abd63a800abe15/w/5a70a4849fe1ac86939683a1/e/898b23bd89df781c76d26549?renderMode=0&uiState=6adeb5b2ef25e90a82731d03
+# Link to View PCB
+[View Here (Onshape Link to 3D model)](https://cad.onshape.com/documents/cac6a0ee35ed9ff679e45177/w/7096c85cfeeff544af9fe895/e/d153b5bab1e7f5f384f60040?renderMode=0&uiState=6b24b23e41a4f6a5c9299663)
 
 # JLCPCB Shipping
 <img width="1827" height="740" alt="image" src="https://github.com/user-attachments/assets/c81ed23b-e8cd-442c-b303-7fb9e78f772b" />
