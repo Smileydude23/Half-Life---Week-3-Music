@@ -11,17 +11,22 @@ My project for week 2 of Half Life, designing a MIDI keyboard fit with a custom 
 | EC11 360 Degree Rotary Encoder Code Switch Digital Potentiometer, 5 Pins, 20 mm Handle with Push Button and Knob Cap | 1 | AliExpress | $4.30 | $4.30 | [View product](https://www.aliexpress.com/item/1005007737001031.html?mp=1&pdp_npi=6%40dis%21CAD%21CAD+13.18%21CAD+6.02%21%21CAD+6.02%21%21%21%402101e7a317928996980796715e0e21%2112000042036189595%21ct%21CA%21-1%21%211%210%21&pdp_ext_f=%7B%22cart2PdpParams%22%3A%7B%22pdpBusinessMode%22%3A%22retail%22%7D%7D) |
 | SK6812 MINI-E RGB | 1 | AliExpress | $2.61 | $2.61 | [View product](https://www.aliexpress.com/item/1005005193716172.html?spm=a2g0o.productlist.main.4.18f51c3cIUkLYf&aem_p4p_detail=202610242003045935978952168640001089784&algo_pvid=d6f7796a-0b9d-4b85-a6c3-4b2694c0acec&algo_exp_id=d6f7796a-0b9d-4b85-a6c3-4b2694c0acec-3&pdp_ext_f=%7B%22order%22%3A%22401%22%2C%22eval%22%3A%221%22%2C%22fromPage%22%3A%22search%22%7D&pdp_npi=6%40dis%21CAD%213.65%211.71%21%21%2117.01%217.98%21%402103274a17928973842642752e0d35%2112000032072424633%21sea%21CA%210%21ABX%211%210%21n_tag%3A-29910%3Bd%3A69b8b40e%3Bm03_new_user%3A-29895%3BpisId%3A5000000218646323&curPageLogUid=DuYAWzNecyzL&utparam-url=scene%3Asearch%7Cquery_from%3A%7Cx_object_id%3A1005005193716172%7C_p_origin_prod%3A&search_p4p_id=202610242003045935978952168640001089784_1) |
 | Kailh Deep Sea Silent Mini Switch, Low-Profile RGB Mechanical Keyboard Switches | 1 | AliExpress | $7.28 | $7.28 | [View product](https://www.aliexpress.com/item/1005008991200855.html?spm=a2g0o.cart.0.0.313638daCTJsAk&mp=1&pdp_npi=6%40dis%21CAD%21CAD+14.16%21CAD+10.19%21%21CAD+10.19%21%21%21%402101e7a317928999680176088e0e21%2112000047491433200%21ct%21CA%21-1%21%211%210%21) |
-| PTA1543-2015CPB103 | 2 | DigiKey | $1.68 | $3.36 | [View product](https://www.digikey.ca/en/products/detail/bourns-inc/PTA1543-2015CPB103/3781165) |
+| PTA1543-2015CPB103 | 2 | DigiKey | $1.65 | $3.30 | [View product](https://www.digikey.ca/en/products/detail/bourns-inc/PTA1543-2015CPB103/3781165) |
+| 296-46521-ND | 1 | DigiKey | $0.72 | $0.72 | [View product](https://www.digikey.ca/en/products/detail/texas-instruments/SN74AHCT125DR/376412) |
+| 330OHM Resistor | 1 | DigiKey | $0.11 | $0.11 | [View product](https://www.digikey.ca/en/products/detail/stackpole-electronics-inc/CF14JT330R/1741399) |
+| Ceramic Capacitor 0.1UF | 1 | Lee's Electronic | $0.55 | $0.55 | [View product](https://leeselectronic.com/en/product/8175-8175CERAMICCAP50V01UF10PCS.html) |
 | PCB Fabrication | 1 | JLCPCB | $4.00 | $4.00 | [View order](https://trade.jlcpcb.com/checkout/payMethod/?unionSettleId=9ce628476af2438d8ece944ed504eca7&systemType=order_pcb&orderTypes=order_pcb&calType=PRE_CAL&couponDemo=1&spm=Jlcpcb.Partcart.1002) |
-| Estimated Total Shipping | 1 | — | — | $4.60 | — |
+| Estimated Total Shipping | 1 | — | — | $13.00 | — |
 
 ## Cost Summary
 
 | Category | Cost |
 |---|---:|
-| Parts and PCB fabrication | $25.11 |
-| Estimated shipping | $4.60 |
-| **Estimated total** | **$29.71 USD** |
+| Parts and PCB fabrication | $26.43 |
+| Estimated shipping | $13.00 |
+| **Estimated total** | **$39.43 USD** |
+| **Requested funds** | **$30.00 USD** |
+| **Self funded** | **$9.43 USD** |
 
 # Link to View PCB
 [View Here (Onshape Link to 3D model)](https://cad.onshape.com/documents/cac6a0ee35ed9ff679e45177/w/7096c85cfeeff544af9fe895/e/d153b5bab1e7f5f384f60040?renderMode=0&uiState=6b24b23e41a4f6a5c9299663)
