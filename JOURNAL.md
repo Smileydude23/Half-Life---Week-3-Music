@@ -10,7 +10,7 @@
 
 | Week | Tier | Hours logged | Entries |
 | --- | --- | --- | --- |
-| Week 3 | Tier 1 | 13.5h | 5 |
+| Week 3 | Tier 1 | 11.5h | 5 |
 
 ## Contents
 
@@ -24,7 +24,7 @@
 
 ### 2026-10-23: 10:45-4:45
 
-**6h**
+**4h** _(6h logged, adjusted by a reviewer)_
 
 10:45-4:45
 
