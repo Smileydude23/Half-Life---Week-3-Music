@@ -36,7 +36,12 @@ My project for week 2 of Half Life, designing a MIDI keyboard fit with a custom 
 
 # Updated Images of Project
 (after the review)
+<img width="1625" height="823" alt="Screenshot 2026-12-18 194422" src="https://github.com/user-attachments/assets/6ab6e30b-5e85-4474-bd4d-8cd66aebb78b" />
+<img width="1450" height="717" alt="Screenshot 2026-12-18 194337" src="https://github.com/user-attachments/assets/05d41a1a-8866-49fe-a5a6-40e6356efe2f" />
+<img width="1097" height="745" alt="image" src="https://github.com/user-attachments/assets/98c42c5d-9f95-4d76-ae4e-13610e9684c5" />
 
+
+# Old Images of Project
 <img width="677" height="657" alt="Screenshot 2026-12-10 230636" src="https://github.com/user-attachments/assets/1b9f8921-0eaf-42c8-b261-0cd258fbfa6b" />
 <img width="863" height="735" alt="Screenshot 2026-12-10 224932" src="https://github.com/user-attachments/assets/9b7a671e-b391-46eb-ba91-e9307f64d0ac" />
 <img width="1206" height="797" alt="Screenshot 2026-12-10 224703" src="https://github.com/user-attachments/assets/eaffef56-1d10-4dc7-a729-0230629a7deb" />
@@ -47,9 +52,6 @@ My project for week 2 of Half Life, designing a MIDI keyboard fit with a custom 
 <img width="632" height="637" alt="Screenshot 2026-12-10 231609" src="https://github.com/user-attachments/assets/1815f34c-5b62-4b3b-aa94-f48f1f1dc929" />
 <img width="861" height="693" alt="Screenshot 2026-12-10 231557" src="https://github.com/user-attachments/assets/5c04fd0e-a246-45dc-87df-8e78c90eaaf3" />
 <img width="1027" height="760" alt="Screenshot 2026-12-10 231541" src="https://github.com/user-attachments/assets/198d87f9-929f-4804-ba5a-71cc62c0baa6" />
-
-
-# Old Images of Project
 <img width="1127" height="497" alt="Screenshot 2026-10-23 151813" src="https://github.com/user-attachments/assets/5e01bf2d-9f4c-4b65-a029-cad5c1e8452b" />
 <img width="586" height="688" alt="Screenshot 2026-10-23 150450" src="https://github.com/user-attachments/assets/5729cd27-7ec1-4588-bda1-d1d83ae39c3a" />
 <img width="662" height="692" alt="Screenshot 2026-10-23 150438" src="https://github.com/user-attachments/assets/55d982da-f0d8-449e-a349-344e4deefa32" />
